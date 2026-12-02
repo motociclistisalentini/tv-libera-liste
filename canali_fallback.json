@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T01:58:58.182730+00:00",
+  "updated_utc": "2026-12-02T02:22:39.911796+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -2388,22 +2388,6 @@
       "logo_present": true
     },
     {
-      "name": "Disney Channel (Germany) (576p)",
-      "id": "DisneyChannel.de@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "group": "Kids",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://s6.hopslan.com/disneyX/index.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
       "name": "Donna TV (480p)",
       "id": "DonnaTV.it@SD",
       "logo": "https://i.imgur.com/39cSNHs.png",
@@ -3750,22 +3734,6 @@
       "logo_present": true
     },
     {
-      "name": "Pluto TV Film Ancora Piu Romantici",
-      "id": "PlutoTVFilmAncoraPiuRomantici.de@IT",
-      "logo": "https://images.pluto.tv/channels/699d87093d5dba980705cca8/colorLogoPNG_1777274173528.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
       "name": "Pluto TV Film Azione",
       "id": "PlutoTVFilmAzione.de@IT",
       "logo": "https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoPNG.png",
@@ -3886,38 +3854,6 @@
       "streams": [
         {
           "url": "https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Pluto TV Notti di Sangue",
-      "id": "PlutoTVNottidiSangue.de@IT",
-      "logo": "https://images.pluto.tv/channels/6911c92b4316999535eb1e08/colorLogoPNG_1766041125862.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://jmp2.uk/plu-6911c92b4316999535eb1e08.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Pluto TV Notti di Terrore",
-      "id": "PlutoTVNottidiTerrore.de@IT",
-      "logo": "https://images.pluto.tv/channels/6911c8dd8caba6f046c5c5d5/colorLogoPNG_1766041208757.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://jmp2.uk/plu-6911c8dd8caba6f046c5c5d5.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -4546,86 +4482,6 @@
           "options": [
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
           ]
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Rakuten TV Action Movies Italy (1080p)",
-      "id": "RakutenTVActionMovies.es@Italy",
-      "logo": "https://i.imgur.com/Meew6eX.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://87f2e2e5e7624e3bad85da1ca2ed31a7.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6067/master.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Rakuten TV Comedy Movies Italy (1080p)",
-      "id": "RakutenTVComedyMovies.es@Italy",
-      "logo": "https://i.imgur.com/Meew6eX.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Rakuten TV Drama Movies Italy (1080p)",
-      "id": "RakutenTVDramaMovies.es@Italy",
-      "logo": "https://i.imgur.com/Meew6eX.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://f84e0b1628464fab846160df957f269e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6094/master.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Rakuten TV Family Movies Italy (1080p)",
-      "id": "RakutenTVFamilyMovies.es@Italy",
-      "logo": "https://i.imgur.com/Meew6eX.png",
-      "group": "Family;Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6215/master.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "Rakuten TV Top Movies Italy (1080p)",
-      "id": "RakutenTVTopMovies.es@Italy",
-      "logo": "https://i.imgur.com/Meew6eX.png",
-      "group": "Movies",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://d4a4999341764c67a67e9ec9eb3790ab.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5984/master.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
         }
       ],
       "epg_verified": false,
