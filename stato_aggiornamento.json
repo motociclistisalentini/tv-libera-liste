@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T02:22:39.916386+00:00",
+  "updated_utc": "2026-12-03T07:13:49.028366+00:00",
   "sources": [
     {
       "source": "TvIt",
@@ -14,7 +14,7 @@
     {
       "source": "IPTV-org Italia",
       "ok": true,
-      "entries": 341
+      "entries": 340
     }
   ],
   "epg_sources": [
@@ -30,7 +30,7 @@
     }
   ],
   "channels": 368,
-  "streams": 449,
+  "streams": 448,
   "logos_associated": 364,
   "logos_missing": [
     "Antenna Tre (480p) [Geo-blocked]",

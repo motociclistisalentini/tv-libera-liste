@@ -124,8 +124,6 @@ https://tvit.leicaflorianrobert.dev/mediaset/la-5/stream.m3u8
 #EXTINF:-1 tvg-id="la-5" tvg-name="La 5" tvg-logo="https://api.superguidatv.it/v1/channels/190/logo?width=120&theme=dark" tvg-chno="130" group-title="mediaset",La 5 [alternativa 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(ka)/index.m3u8
-#EXTINF:-1 tvg-id="la-5" tvg-name="La 5" tvg-logo="https://api.superguidatv.it/v1/channels/190/logo?width=120&theme=dark" tvg-chno="130" group-title="mediaset",La 5 [alternativa 2]
-https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8
 #EXTINF:-1 tvg-id="real-time" tvg-name="Real Time" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" tvg-chno="131" group-title="discovery",Real Time
 https://tvit.leicaflorianrobert.dev/discovery/real-time/stream.m3u8
 #EXTINF:-1 tvg-id="real-time" tvg-name="Real Time" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" tvg-chno="131" group-title="discovery",Real Time [alternativa 1]

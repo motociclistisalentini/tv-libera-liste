@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T02:22:39.911796+00:00",
+  "updated_utc": "2026-12-03T07:13:49.024435+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -523,11 +523,6 @@
           "options": [
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
           ]
-        },
-        {
-          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
         }
       ],
       "epg_verified": true,
