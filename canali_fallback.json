@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07T08:03:51.849911+00:00",
+  "updated_utc": "2026-12-08T01:57:45.897233+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -4392,7 +4392,7 @@
       "number": "",
       "streams": [
         {
-          "url": "https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index.m3u8",
+          "url": "https://tinyurl.com/RadioTVSerieA",
           "source": "IPTV-org Italia",
           "options": []
         }
