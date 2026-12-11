@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T22:37:59.056750+00:00",
+  "updated_utc": "2026-12-11T15:01:47.405620+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -3307,6 +3307,22 @@
       ],
       "epg_verified": false,
       "logo_present": false
+    },
+    {
+      "name": "MGG TV",
+      "id": "MGGTV.fr@SD",
+      "logo": "https://i.imgur.com/TFXXcIB.png",
+      "group": "Sports",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": true
     },
     {
       "name": "Minformo TV (720p)",
