@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T15:01:47.409157+00:00",
+  "updated_utc": "2026-12-12T09:31:23.050915+00:00",
   "sources": [
     {
       "source": "TvIt",
@@ -26,7 +26,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
       "ok": true,
-      "channels": 195
+      "channels": 196
     }
   ],
   "channels": 369,
