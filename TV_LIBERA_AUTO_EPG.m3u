@@ -189,8 +189,7 @@ https://tvit.leicaflorianrobert.dev/rai/rai-yoyo/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899
 #EXTINF:-1 tvg-id="rai-yoyo" tvg-name="Rai Yoyo" tvg-logo="https://api.superguidatv.it/v1/channels/227/logo?width=120&theme=dark" tvg-chno="143" group-title="rai",Rai Yoyo [alternativa 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://95.141.36.9:8080/stream/156/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://api.superguidatv.it/v1/channels/196/logo?width=120&theme=dark" tvg-chno="146" group-title="mediaset",Cartoonito
 https://tvit.leicaflorianrobert.dev/mediaset/cartoonito/stream.m3u8
 #EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://api.superguidatv.it/v1/channels/196/logo?width=120&theme=dark" tvg-chno="146" group-title="mediaset",Cartoonito [alternativa 1]

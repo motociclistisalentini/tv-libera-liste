@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T21:30:09.466866+00:00",
+  "updated_utc": "2026-12-14T14:00:12.650721+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -814,11 +814,9 @@
           ]
         },
         {
-          "url": "http://95.141.36.9:8080/stream/156/index.m3u8",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8",
           "source": "IPTV-org Italia",
-          "options": [
-            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          ]
+          "options": []
         }
       ],
       "epg_verified": true,
