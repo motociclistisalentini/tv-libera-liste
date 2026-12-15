@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14T14:00:12.650721+00:00",
+  "updated_utc": "2026-12-15T13:54:04.279046+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -3352,6 +3352,22 @@
         }
       ],
       "epg_verified": false,
+      "logo_present": true
+    },
+    {
+      "name": "MTV (Italy)",
+      "id": "MTV.HD.it",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "group": "Entertainment",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": true,
       "logo_present": true
     },
     {
