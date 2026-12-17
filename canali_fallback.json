@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T21:02:08.541813+00:00",
+  "updated_utc": "2026-12-17T05:49:09.203631+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -523,6 +523,11 @@
           "options": [
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
           ]
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
         }
       ],
       "epg_verified": true,
@@ -2134,6 +2139,22 @@
       "logo_present": true
     },
     {
+      "name": "Canale Italia (720p)",
+      "id": "CanaleItalia.it@SD",
+      "logo": "https://i.imgur.com/ZqxOFkN.png",
+      "group": "General",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://liveac915ha.streamcloud.it/channel11/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": true
+    },
+    {
       "name": "Cartoon Network (Italy)",
       "id": "Cartoon.Network.it",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
@@ -2429,6 +2450,22 @@
       "logo_present": true
     },
     {
+      "name": "EQUtv (576p)",
+      "id": "EQUtv.it",
+      "logo": "https://i.imgur.com/qGwFGQ4.png",
+      "group": "Sports",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": true,
+      "logo_present": true
+    },
+    {
       "name": "Espansione TV (576p)",
       "id": "EspansioneTV.it@SD",
       "logo": "https://i.imgur.com/NZJi7mm.png",
@@ -2637,14 +2674,14 @@
       "logo_present": true
     },
     {
-      "name": "Gambero Rosso Channel (720p)",
+      "name": "Gambero Rosso Channel (1080p)",
       "id": "GamberoRossoChannel.it@SD",
       "logo": "https://i.imgur.com/x5cwb1q.png",
       "group": "Cooking;Lifestyle",
       "number": "",
       "streams": [
         {
-          "url": "https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8",
+          "url": "https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -4335,6 +4372,22 @@
       "logo_present": true
     },
     {
+      "name": "Radio Italia TV (576p)",
+      "id": "Radio.Italia.TV.HD.it",
+      "logo": "https://i.imgur.com/XqNhQp6.png",
+      "group": "Music",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": true,
+      "logo_present": true
+    },
+    {
       "name": "Radio Norba TV (1080p)",
       "id": "RADIONORBA.TV.it",
       "logo": "https://i.imgur.com/Tucoyzy.png",
@@ -4375,6 +4428,22 @@
       "streams": [
         {
           "url": "https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": true
+    },
+    {
+      "name": "Radio Radio TV (720p)",
+      "id": "RadioRadioTV.it@SD",
+      "logo": "https://i.imgur.com/ZDHBfdI.png",
+      "group": "Undefined",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -4527,6 +4596,22 @@
       ],
       "epg_verified": false,
       "logo_present": true
+    },
+    {
+      "name": "Rei TV (1080p)",
+      "id": "ReiTV.it@SD",
+      "logo": "",
+      "group": "General",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": false
     },
     {
       "name": "Rete 55",
@@ -6336,6 +6421,22 @@
       ],
       "epg_verified": false,
       "logo_present": true
+    },
+    {
+      "name": "Video Mediterraneo (1080p)",
+      "id": "VideoMediterraneo.it@SD",
+      "logo": "",
+      "group": "General",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": false
     },
     {
       "name": "Video Rola (1080p)",
