@@ -170,7 +170,7 @@ https://tvit.leicaflorianrobert.dev/mediaset/top-crime/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8
 #EXTINF:-1 tvg-id="top-crime" tvg-name="Top Crime" tvg-logo="https://api.superguidatv.it/v1/channels/193/logo?width=120&theme=dark" tvg-chno="139" group-title="mediaset",Top Crime [alternativa 2]
-https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="boing" tvg-name="Boing" tvg-logo="https://api.superguidatv.it/v1/channels/195/logo?width=120&theme=dark" tvg-chno="140" group-title="mediaset",Boing
 https://tvit.leicaflorianrobert.dev/mediaset/boing/stream.m3u8
 #EXTINF:-1 tvg-id="boing" tvg-name="Boing" tvg-logo="https://api.superguidatv.it/v1/channels/195/logo?width=120&theme=dark" tvg-chno="140" group-title="mediaset",Boing [alternativa 1]
@@ -263,14 +263,13 @@ https://tvit.leicaflorianrobert.dev/sportitalia/sportitalia/stream.m3u8
 #EXTINF:-1 tvg-id="sportitalia" tvg-name="Sportitalia" tvg-logo="https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark" tvg-chno="160" group-title="sportitalia",Sportitalia [alternativa 1]
 https://di-kzbhv8pw.vo.lswcdn.net/sportitalia/sihd_480p/chunklist.m3u8
 #EXTINF:-1 tvg-id="sportitalia" tvg-name="Sportitalia" tvg-logo="https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark" tvg-chno="160" group-title="sportitalia",Sportitalia [alternativa 2]
-https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-id="Solocalcio.it.it" tvg-name="SoloCalcio" tvg-logo="https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/solocalcio.png" tvg-chno="161" group-title="Altro",SoloCalcio
 https://di-kzbhv8pw.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTennis.HD.it" tvg-name="Supertennis" tvg-logo="https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/supertennis.png" tvg-chno="164" group-title="Altro",Supertennis
 https://eclexiafitms.streaming.mediaservices.windows.net/d4647546-f787-4cd1-a0a1-9d9c492c5bc0/f60ccca6-cca6-4bf8-b65d-47ceb9b3bbe9.ism/manifest(format=mpd-time-csf)
 #EXTINF:-1 tvg-id="SuperTennis.HD.it" tvg-name="Supertennis" tvg-logo="https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/supertennis.png" tvg-chno="164" group-title="Altro",Supertennis [alternativa 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://57.128.225.206/stream/7/index.m3u8
+https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="ALMA TV" tvg-logo="https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/almatv.png" tvg-chno="165" group-title="Altro",ALMA TV
 https://streaming.softwarecreation.it/AlmaTv/AlmaTv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="ALMA TV" tvg-logo="https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/almatv.png" tvg-chno="165" group-title="Altro",ALMA TV [alternativa 1]
@@ -334,8 +333,8 @@ https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="16AnnieIncinta.de@IT" tvg-name="16 Anni e Incinta" tvg-logo="https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png" tvg-chno="" group-title="Entertainment",16 Anni e Incinta
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="20 [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png" tvg-chno="" group-title="Entertainment",20 [Geo-blocked]
-https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8
+#EXTINF:-1 tvg-id="20" tvg-name="20 (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png" tvg-chno="" group-title="Entertainment",20 (1080p) [Geo-blocked]
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="50Canale.it@SD" tvg-name="50 Canale (720p)" tvg-logo="https://i.imgur.com/D3OTRzf.png" tvg-chno="" group-title="General",50 Canale (720p)
 https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
 #EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-name="51 Radio TV (480p) [Geo-blocked]" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" tvg-chno="" group-title="Music",51 Radio TV (480p) [Geo-blocked]
@@ -757,8 +756,8 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/p
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RTMTV.it@SD" tvg-name="RTM TV (1080p)" tvg-logo="https://i.imgur.com/w9Twxsi.png" tvg-chno="" group-title="General",RTM TV (1080p)
 https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
-#EXTINF:-1 tvg-id="RTP.it@SD" tvg-name="RTP (Italy) (404p)" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png" tvg-chno="" group-title="Undefined",RTP (Italy) (404p)
-https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP.it@SD" tvg-name="RTP (Italy) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png" tvg-chno="" group-title="Undefined",RTP (Italy) (720p)
+http://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTTRTrento.it@SD" tvg-name="RTTR Trento (720p)" tvg-logo="https://i.imgur.com/6DyzN8M.png" tvg-chno="" group-title="Undefined",RTTR Trento (720p)
 https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV38.it@SD" tvg-name="RTV38 (576p)" tvg-logo="https://i.imgur.com/YOlwudm.png" tvg-chno="" group-title="General",RTV38 (576p)

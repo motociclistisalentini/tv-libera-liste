@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T22:03:07.131790+00:00",
+  "updated_utc": "2026-12-18T05:18:47.323199+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -735,7 +735,7 @@
           ]
         },
         {
-          "url": "https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8",
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -1127,7 +1127,7 @@
           "options": []
         },
         {
-          "url": "https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8",
+          "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -1164,11 +1164,9 @@
           "options": []
         },
         {
-          "url": "http://57.128.225.206/stream/7/index.m3u8",
+          "url": "https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8",
           "source": "IPTV-org Italia",
-          "options": [
-            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          ]
+          "options": []
         }
       ],
       "epg_verified": true,
@@ -1593,14 +1591,14 @@
       "logo_present": true
     },
     {
-      "name": "20 [Geo-blocked]",
+      "name": "20 (1080p) [Geo-blocked]",
       "id": "20",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png",
       "group": "Entertainment",
       "number": "",
       "streams": [
         {
-          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8",
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -4902,14 +4900,14 @@
       "logo_present": true
     },
     {
-      "name": "RTP (Italy) (404p)",
+      "name": "RTP (Italy) (720p)",
       "id": "RTP.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png",
       "group": "Undefined",
       "number": "",
       "streams": [
         {
-          "url": "https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8",
+          "url": "http://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
