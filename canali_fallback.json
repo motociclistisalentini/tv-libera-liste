@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T21:34:29.127337+00:00",
+  "updated_utc": "2026-12-21T05:36:55.430665+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -4391,6 +4391,22 @@
       "logo_present": true
     },
     {
+      "name": "Radio Italia Trend TV (720p)",
+      "id": "Radio.Italia.Trend.Tv.HD.it",
+      "logo": "https://i.imgur.com/HNrKqGM.png",
+      "group": "Music",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": true,
+      "logo_present": true
+    },
+    {
       "name": "Radio Italia TV (576p)",
       "id": "Radio.Italia.TV.HD.it",
       "logo": "https://i.imgur.com/XqNhQp6.png",
@@ -4495,6 +4511,22 @@
       "streams": [
         {
           "url": "https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": true
+    },
+    {
+      "name": "Radio Ticino Channel (1080p)",
+      "id": "RadioTicinoChannel.it@SD",
+      "logo": "https://i.imgur.com/aY715xZ.png",
+      "group": "Undefined",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://radioticino.com/tv.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
