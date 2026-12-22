@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T00:31:50.334036+00:00",
+  "updated_utc": "2026-12-22T13:58:14.131193+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -134,12 +134,12 @@
           ]
         },
         {
-          "url": "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
+          "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         },
         {
-          "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8",
+          "url": "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -326,12 +326,12 @@
           ]
         },
         {
-          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8",
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         },
         {
-          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8",
+          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -629,12 +629,12 @@
           ]
         },
         {
-          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8",
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         },
         {
-          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8",
+          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -904,12 +904,12 @@
           ]
         },
         {
-          "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
+          "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         },
         {
-          "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
+          "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
@@ -2011,7 +2011,7 @@
       "logo_present": true
     },
     {
-      "name": "BTL TV (Netherlands) (1080p)",
+      "name": "BTL TV (1080p)",
       "id": "BTLTV.nl@SD",
       "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
       "group": "Religious",
@@ -2171,7 +2171,7 @@
       "logo_present": true
     },
     {
-      "name": "Cartoon Network (Italy)",
+      "name": "Cartoon Network",
       "id": "Cartoon.Network.it",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "group": "Animation;Kids",
@@ -2381,7 +2381,7 @@
       "logo_present": true
     },
     {
-      "name": "Discovery Channel (Italy) (1080p)",
+      "name": "Discovery Channel (1080p)",
       "id": "Discovery.Channel.it",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "group": "Entertainment",
@@ -2402,7 +2402,7 @@
       "logo_present": true
     },
     {
-      "name": "Discovery Turbo (Italy) (1080p)",
+      "name": "Discovery Turbo (1080p)",
       "id": "DiscoveryTurbo.it@SD",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png",
       "group": "Auto",
@@ -2562,7 +2562,7 @@
       "logo_present": true
     },
     {
-      "name": "Euro TV (Italy) (720p) [Not 24/7]",
+      "name": "Euro TV (720p) [Not 24/7]",
       "id": "EuroTV.it@SD",
       "logo": "https://i.imgur.com/HFWWzKT.png",
       "group": "Undefined",
@@ -2706,7 +2706,7 @@
       "logo_present": true
     },
     {
-      "name": "Geordie Shore (Germany)",
+      "name": "Geordie Shore",
       "id": "GeordieShore.de@IT",
       "logo": "https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png",
       "group": "Entertainment",
@@ -2802,7 +2802,7 @@
       "logo_present": true
     },
     {
-      "name": "HGTV (Italy) (1080p)",
+      "name": "HGTV (1080p)",
       "id": "HGTV.it",
       "logo": "https://i.imgur.com/ejPii8T.png",
       "group": "Lifestyle",
@@ -2882,7 +2882,7 @@
       "logo_present": true
     },
     {
-      "name": "Inter TV (Italy) (1080p)",
+      "name": "Inter TV (1080p)",
       "id": "Inter.TV.it",
       "logo": "https://i.imgur.com/FUTqh2L.png",
       "group": "Sports",
@@ -2985,7 +2985,7 @@
       "logo_present": true
     },
     {
-      "name": "Juwelo (Italy) (480p)",
+      "name": "Juwelo (480p)",
       "id": "Juwelo.it@SD",
       "logo": "https://i.imgur.com/T3r1khc.png",
       "group": "Shop",
@@ -3413,7 +3413,7 @@
       "logo_present": true
     },
     {
-      "name": "MTV (Italy)",
+      "name": "MTV",
       "id": "MTV.HD.it",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
       "group": "Entertainment",
@@ -3445,7 +3445,7 @@
       "logo_present": true
     },
     {
-      "name": "Nick Jr. (Italy) (720p)",
+      "name": "Nick Jr. (720p)",
       "id": "Nick.Jr.it",
       "logo": "https://i.imgur.com/6p3eFgf.png",
       "group": "Kids",
@@ -3461,7 +3461,7 @@
       "logo_present": true
     },
     {
-      "name": "Nickelodeon (Italy) (720p)",
+      "name": "Nickelodeon (720p)",
       "id": "Nickelodeon.it",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "group": "Kids",
@@ -3477,7 +3477,7 @@
       "logo_present": true
     },
     {
-      "name": "NTN (Italy) (720p)",
+      "name": "NTN (720p)",
       "id": "NTN.it@SD",
       "logo": "https://i.imgur.com/AW5fJwa.png",
       "group": "General",
@@ -3527,7 +3527,7 @@
       "logo_present": true
     },
     {
-      "name": "Onda TV (Italy) (568p)",
+      "name": "Onda TV (568p)",
       "id": "OndaTV.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/9/99/Ondatv.jpg/512px-Ondatv.jpg",
       "group": "General",
@@ -3799,7 +3799,7 @@
       "logo_present": true
     },
     {
-      "name": "Pluto TV Film (Germany)",
+      "name": "Pluto TV Film",
       "id": "PlutoTVFilm.de@IT",
       "logo": "https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png",
       "group": "Movies",
@@ -4039,7 +4039,7 @@
       "logo_present": true
     },
     {
-      "name": "Pluto TV Sport (Germany)",
+      "name": "Pluto TV Sport",
       "id": "PlutoTVSport.de@IT",
       "logo": "https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png",
       "group": "Sports",
@@ -4151,7 +4151,7 @@
       "logo_present": true
     },
     {
-      "name": "Prima TV (Italy) (720p)",
+      "name": "Prima TV (720p)",
       "id": "PrimaTV.it@SD",
       "logo": "https://i.imgur.com/HE9c8Sk.png",
       "group": "General",
@@ -4937,7 +4937,7 @@
       "logo_present": true
     },
     {
-      "name": "RTP (Italy) (720p)",
+      "name": "RTP (720p)",
       "id": "RTP.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png",
       "group": "Undefined",
@@ -5397,7 +5397,7 @@
       "logo_present": true
     },
     {
-      "name": "Sky Sport Tennis (Italy) (1080p)",
+      "name": "Sky Sport Tennis (1080p)",
       "id": "Sky.Sport.Tennis.it",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
       "group": "Sports",
@@ -5429,7 +5429,7 @@
       "logo_present": true
     },
     {
-      "name": "Sophia TV (Italy) (720p)",
+      "name": "Sophia TV (720p)",
       "id": "SophiaTV.it@SD",
       "logo": "https://i.imgur.com/RPXusvS.png",
       "group": "Undefined",
@@ -5562,7 +5562,7 @@
       "logo_present": true
     },
     {
-      "name": "Super TV (Italy) (720p)",
+      "name": "Super TV (720p)",
       "id": "SuperTV.it@SD",
       "logo": "https://i.imgur.com/hxF3yhw.png",
       "group": "General;Series",
@@ -6138,7 +6138,7 @@
       "logo_present": true
     },
     {
-      "name": "Telenord (Italy) (576p) [Not 24/7]",
+      "name": "Telenord (576p) [Not 24/7]",
       "id": "Telenord.it@SD",
       "logo": "https://telenord.it/assets/images/logo.png",
       "group": "Undefined",
