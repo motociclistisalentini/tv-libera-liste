@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T05:57:59.008229+00:00",
+  "updated_utc": "2026-12-23T13:44:55.940361+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -6386,22 +6386,6 @@
       "streams": [
         {
           "url": "https://5cbd3bc28341f.streamlock.net:444/televallo/live/playlist.m3u8",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": false,
-      "logo_present": true
-    },
-    {
-      "name": "TeleVenezia (576p)",
-      "id": "TeleVenezia.it@SD",
-      "logo": "https://i.imgur.com/RG4o4Ni.png",
-      "group": "Undefined",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://59d8c0cee6f3d.streamlock.net/televenezia/televenezia/playlist.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }

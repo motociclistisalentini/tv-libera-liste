@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T05:57:59.016520+00:00",
+  "updated_utc": "2026-12-23T13:44:55.944867+00:00",
   "sources": [
     {
       "source": "TvIt",
@@ -14,7 +14,7 @@
     {
       "source": "IPTV-org Italia",
       "ok": true,
-      "entries": 373
+      "entries": 372
     }
   ],
   "epg_sources": [
@@ -29,9 +29,9 @@
       "channels": 196
     }
   ],
-  "channels": 395,
-  "streams": 481,
-  "logos_associated": 389,
+  "channels": 394,
+  "streams": 480,
+  "logos_associated": 388,
   "logos_missing": [
     "Antenna Tre (480p) [Geo-blocked]",
     "Giovanni Paolo TV (1080p)",
@@ -41,5 +41,5 @@
     "Video Mediterraneo (1080p)"
   ],
   "epg_matched": 104,
-  "epg_unmatched": 291
+  "epg_unmatched": 290
 }
