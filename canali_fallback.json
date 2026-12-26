@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T22:52:10.760238+00:00",
+  "updated_utc": "2026-12-26T05:50:18.070703+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -23,6 +23,11 @@
           "options": [
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
           ]
+        },
+        {
+          "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
         },
         {
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8",
@@ -53,11 +58,9 @@
           ]
         },
         {
-          "url": "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
           "source": "IPTV-org Italia",
-          "options": [
-            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          ]
+          "options": []
         }
       ],
       "epg_verified": true,
@@ -81,6 +84,11 @@
           "options": [
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
           ]
+        },
+        {
+          "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
         }
       ],
       "epg_verified": true,
@@ -559,7 +567,7 @@
           "options": []
         },
         {
-          "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         },
@@ -2269,6 +2277,22 @@
       "logo_present": true
     },
     {
+      "name": "Club TV (Italy) (576p)",
+      "id": "ClubTV.it@SD",
+      "logo": "",
+      "group": "News;Sports",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": false
+    },
+    {
       "name": "Comedy Play",
       "id": "comedy-play",
       "logo": "https://assets.antenaplay.ro/2023/04/13/AUZDYJFeAKhziBVlUWTK.png",
@@ -3365,7 +3389,7 @@
       "logo_present": false
     },
     {
-      "name": "MGG TV",
+      "name": "MGG TV (720p)",
       "id": "MGGTV.fr@SD",
       "logo": "https://i.imgur.com/TFXXcIB.png",
       "group": "Sports",

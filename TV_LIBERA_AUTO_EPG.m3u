@@ -5,6 +5,8 @@ https://tvit.leicaflorianrobert.dev/rai/rai-1/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803
 #EXTINF:-1 tvg-id="rai-1" tvg-name="Rai 1" tvg-logo="https://api.superguidatv.it/v1/channels/217/logo?width=120&theme=dark" tvg-chno="101" group-title="rai",Rai 1 [alternativa 2]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
+#EXTINF:-1 tvg-id="rai-1" tvg-name="Rai 1" tvg-logo="https://api.superguidatv.it/v1/channels/217/logo?width=120&theme=dark" tvg-chno="101" group-title="rai",Rai 1 [alternativa 3]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rai-2" tvg-name="Rai 2" tvg-logo="https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark" tvg-chno="102" group-title="rai",Rai 2
 https://tvit.leicaflorianrobert.dev/rai/rai-2/stream.m3u8
@@ -12,13 +14,14 @@ https://tvit.leicaflorianrobert.dev/rai/rai-2/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718
 #EXTINF:-1 tvg-id="rai-2" tvg-name="Rai 2" tvg-logo="https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark" tvg-chno="102" group-title="rai",Rai 2 [alternativa 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
 #EXTINF:-1 tvg-id="rai-3" tvg-name="Rai 3" tvg-logo="https://api.superguidatv.it/v1/channels/219/logo?width=120&theme=dark" tvg-chno="103" group-title="rai",Rai 3
 https://tvit.leicaflorianrobert.dev/rai/rai-3/stream.m3u8
 #EXTINF:-1 tvg-id="rai-3" tvg-name="Rai 3" tvg-logo="https://api.superguidatv.it/v1/channels/219/logo?width=120&theme=dark" tvg-chno="103" group-title="rai",Rai 3 [alternativa 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709
+#EXTINF:-1 tvg-id="rai-3" tvg-name="Rai 3" tvg-logo="https://api.superguidatv.it/v1/channels/219/logo?width=120&theme=dark" tvg-chno="103" group-title="rai",Rai 3 [alternativa 2]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
 #EXTINF:-1 tvg-id="rete-4" tvg-name="Rete 4" tvg-logo="https://api.superguidatv.it/v1/channels/189/logo?width=120&theme=dark" tvg-chno="104" group-title="mediaset",Rete 4
 https://tvit.leicaflorianrobert.dev/mediaset/rete-4/stream.m3u8
 #EXTINF:-1 tvg-id="rete-4" tvg-name="Rete 4" tvg-logo="https://api.superguidatv.it/v1/channels/189/logo?width=120&theme=dark" tvg-chno="104" group-title="mediaset",Rete 4 [alternativa 1]
@@ -134,7 +137,7 @@ https://tvit.leicaflorianrobert.dev/discovery/real-time/stream.m3u8
 #EXTINF:-1 tvg-id="real-time" tvg-name="Real Time" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" tvg-chno="131" group-title="discovery",Real Time [alternativa 1]
 https://sbshdlu5-lh.akamaihd.net/i/sbshdl_4@810998/master.m3u8
 #EXTINF:-1 tvg-id="real-time" tvg-name="Real Time" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" tvg-chno="131" group-title="discovery",Real Time [alternativa 2]
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8
 #EXTINF:-1 tvg-id="real-time" tvg-name="Real Time" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" tvg-chno="131" group-title="discovery",Real Time [alternativa 3]
 http://102.129.186.182:81/realtime/index.m3u8
 #EXTINF:-1 tvg-id="QVC.it" tvg-name="QVC" tvg-logo="https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/qvc.png" tvg-chno="132" group-title="Altro",QVC
@@ -424,6 +427,8 @@ https://jmp2.uk/plu-65cb78b83a116800079e2e35.m3u8
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
 #EXTINF:-1 tvg-id="ClassTVModa.it@SD" tvg-name="Class TV Moda (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" tvg-chno="" group-title="Lifestyle",Class TV Moda (1080p)
 https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxAKdpdnH8gYPtFSg2hr2m8v11-0gQsz2FldP--C6DTACA-
+#EXTINF:-1 tvg-id="ClubTV.it@SD" tvg-name="Club TV (Italy) (576p)" tvg-logo="" tvg-chno="" group-title="News;Sports",Club TV (Italy) (576p)
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-id="comedy-play" tvg-name="Comedy Play" tvg-logo="https://assets.antenaplay.ro/2023/04/13/AUZDYJFeAKhziBVlUWTK.png" tvg-chno="" group-title="antena",Comedy Play
 https://tvit.leicaflorianrobert.dev/antena/comedy-play/stream.m3u8
 #EXTINF:-1 tvg-id="CompanyTV.it@SD" tvg-name="Company TV (720p)" tvg-logo="https://i.imgur.com/ccdwsWj.png" tvg-chno="" group-title="Music",Company TV (720p)
@@ -568,7 +573,7 @@ https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
 https://59bb40cf810aa.streamlock.net:4443/streamingvincente/streamingvincente/playlist.m3u8
 #EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-name="Medjugorje Italia TV (480p)" tvg-logo="" tvg-chno="" group-title="Religious",Medjugorje Italia TV (480p)
 https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-name="MGG TV" tvg-logo="https://i.imgur.com/TFXXcIB.png" tvg-chno="" group-title="Sports",MGG TV
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-name="MGG TV (720p)" tvg-logo="https://i.imgur.com/TFXXcIB.png" tvg-chno="" group-title="Sports",MGG TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-name="Minformo TV (720p)" tvg-logo="https://i.imgur.com/9Oq6fLw.png" tvg-chno="" group-title="News",Minformo TV (720p)
 https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
