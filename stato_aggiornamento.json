@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T22:14:32.343109+00:00",
+  "updated_utc": "2026-12-28T06:24:27.870760+00:00",
   "sources": [
     {
       "source": "TvIt",
@@ -14,7 +14,7 @@
     {
       "source": "IPTV-org Italia",
       "ok": true,
-      "entries": 375
+      "entries": 350
     }
   ],
   "epg_sources": [
@@ -29,9 +29,9 @@
       "channels": 196
     }
   ],
-  "channels": 395,
-  "streams": 483,
-  "logos_associated": 388,
+  "channels": 377,
+  "streams": 458,
+  "logos_associated": 370,
   "logos_missing": [
     "Antenna Tre (480p) [Geo-blocked]",
     "Club TV (Italy) (576p)",
@@ -41,6 +41,6 @@
     "Tele One 16 (1080p)",
     "Video Mediterraneo (1080p)"
   ],
-  "epg_matched": 104,
-  "epg_unmatched": 291
+  "epg_matched": 93,
+  "epg_unmatched": 284
 }
