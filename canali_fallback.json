@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T22:25:36.222781+00:00",
+  "updated_utc": "2026-12-29T07:02:47.809289+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -2872,6 +2872,22 @@
       "streams": [
         {
           "url": "https://jmp2.uk/plu-61fbd3f0733df400076c9a2d.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": true
+    },
+    {
+      "name": "Imam Hussein TV3 English (1080p)",
+      "id": "ImamHusseinTV3English.iq@SD",
+      "logo": "https://i.imgur.com/emQRHQZ.png",
+      "group": "Religious",
+      "number": "",
+      "streams": [
+        {
+          "url": "http://en.imamhossaintv.com/live/ih3.m3u8",
           "source": "IPTV-org Italia",
           "options": []
         }
