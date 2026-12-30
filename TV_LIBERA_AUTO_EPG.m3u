@@ -554,6 +554,8 @@ https://amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv/playlist.m3u8
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MariaVisionItalia.it@SD" tvg-name="Maria Vision Italia (1080p)" tvg-logo="https://i.imgur.com/gP3XAlV.jpeg" tvg-chno="" group-title="Religious",Maria Vision Italia (1080p)
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
+#EXTINF:-1 tvg-id="MatchMusic.it@HD" tvg-name="Match Music (1080p)" tvg-logo="" tvg-chno="" group-title="Music",Match Music (1080p)
+https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
 #EXTINF:-1 tvg-id="20" tvg-name="Mediaset 20" tvg-logo="https://api.superguidatv.it/v1/channels/443/logo?width=120&theme=dark" tvg-chno="" group-title="mediaset",Mediaset 20
 https://tvit.leicaflorianrobert.dev/mediaset/20/stream.m3u8
 #EXTINF:-1 tvg-id="MediasetItalia.it@SD" tvg-name="Mediaset Italia (1080p)" tvg-logo="https://i.imgur.com/F4gyqhw.png" tvg-chno="" group-title="General",Mediaset Italia (1080p)
@@ -663,7 +665,7 @@ https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
 https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8
 #EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-name="Prima Free (720p)" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" tvg-chno="" group-title="General",Prima Free (720p)
 https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-name="Prima TV (Italy) (720p)" tvg-logo="https://i.imgur.com/HE9c8Sk.png" tvg-chno="" group-title="General",Prima TV (Italy) (720p)
+#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-name="Prima TV (720p)" tvg-logo="https://i.imgur.com/HE9c8Sk.png" tvg-chno="" group-title="General",Prima TV (720p)
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimAntennaTV.it@SD" tvg-name="PrimAntenna TV (720p)" tvg-logo="https://i.imgur.com/4Bx2321.png" tvg-chno="" group-title="General",PrimAntenna TV (720p)
 https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8

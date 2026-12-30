@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T19:55:49.151506+00:00",
+  "updated_utc": "2026-12-30T06:19:25.554249+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -3308,6 +3308,22 @@
       "logo_present": true
     },
     {
+      "name": "Match Music (1080p)",
+      "id": "MatchMusic.it@HD",
+      "logo": "",
+      "group": "Music",
+      "number": "",
+      "streams": [
+        {
+          "url": "https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8",
+          "source": "IPTV-org Italia",
+          "options": []
+        }
+      ],
+      "epg_verified": false,
+      "logo_present": false
+    },
+    {
       "name": "Mediaset 20",
       "id": "20",
       "logo": "https://api.superguidatv.it/v1/channels/443/logo?width=120&theme=dark",
@@ -4162,7 +4178,7 @@
       "logo_present": true
     },
     {
-      "name": "Prima TV (Italy) (720p)",
+      "name": "Prima TV (720p)",
       "id": "PrimaTV.it@SD",
       "logo": "https://i.imgur.com/HE9c8Sk.png",
       "group": "General",

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T19:55:49.161565+00:00",
+  "updated_utc": "2026-12-30T06:19:25.558373+00:00",
   "sources": [
     {
       "source": "TvIt",
@@ -14,7 +14,7 @@
     {
       "source": "IPTV-org Italia",
       "ok": true,
-      "entries": 350
+      "entries": 351
     }
   ],
   "epg_sources": [
@@ -29,18 +29,19 @@
       "channels": 196
     }
   ],
-  "channels": 377,
-  "streams": 458,
+  "channels": 378,
+  "streams": 459,
   "logos_associated": 370,
   "logos_missing": [
     "Antenna Tre (480p) [Geo-blocked]",
     "Club TV (Italy) (576p)",
     "Giovanni Paolo TV (1080p)",
+    "Match Music (1080p)",
     "Medjugorje Italia TV (480p)",
     "Rei TV (1080p)",
     "Tele One 16 (1080p)",
     "Video Mediterraneo (1080p)"
   ],
   "epg_matched": 93,
-  "epg_unmatched": 284
+  "epg_unmatched": 285
 }
