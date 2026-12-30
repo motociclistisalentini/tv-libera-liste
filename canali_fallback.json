@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T06:19:25.554249+00:00",
+  "updated_utc": "2026-12-30T23:36:26.791447+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -4178,7 +4178,7 @@
       "logo_present": true
     },
     {
-      "name": "Prima TV (720p)",
+      "name": "Prima TV (Italy) (720p)",
       "id": "PrimaTV.it@SD",
       "logo": "https://i.imgur.com/HE9c8Sk.png",
       "group": "General",
