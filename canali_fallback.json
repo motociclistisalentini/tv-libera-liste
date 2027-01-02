@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T19:49:56.779227+00:00",
+  "updated_utc": "2027-01-02T06:06:43.579830+00:00",
   "epg": [
     "https://tvit.leicaflorianrobert.dev/epg/list.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
@@ -3438,22 +3438,6 @@
       "logo_present": true
     },
     {
-      "name": "MTV (Italy)",
-      "id": "MTV.HD.it",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-      "group": "Entertainment",
-      "number": "",
-      "streams": [
-        {
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622",
-          "source": "IPTV-org Italia",
-          "options": []
-        }
-      ],
-      "epg_verified": true,
-      "logo_present": true
-    },
-    {
       "name": "Nautical Channel (720p)",
       "id": "NauticalChannel.it@SD",
       "logo": "https://i.imgur.com/2ByDyzL.png",
@@ -4178,7 +4162,7 @@
       "logo_present": true
     },
     {
-      "name": "Prima TV (Italy) (720p)",
+      "name": "Prima TV (720p)",
       "id": "PrimaTV.it@SD",
       "logo": "https://i.imgur.com/HE9c8Sk.png",
       "group": "General",
